@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data, models and experiment output
+/data/
+/models/
+/runs/
+/mlruns/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Secrets and local files
+.env
+.DS_Store
+Thumbs.db
+desktop.ini
